@@ -59,7 +59,7 @@ As a Software Engineer II at MiCamp Solutions in Scottsdale, I'm leading develop
 ## 📫 Let's Connect
 
 - 📧 Email: [kc.py@icloud.com](mailto:kc.py@icloud.com)
-- 💼 LinkedIn: [linkedin.com/in/kevinc-dev](https://www.linkedin.com/in/kevinc-dev/)
+- 💼 LinkedIn: [linkedin.com/in/kevc-dev](https://www.linkedin.com/in/kevc-dev/)
 - 🌐 Website: [kevc-dev.github.io](https://kevc-dev.github.io)
 
 ---
