@@ -1,35 +1,40 @@
-# 👋 Hi, I'm Kevin
+# Hi, I'm Kevin Calescibetta
 
-Senior Software Engineer with 6+ years of experience building payment processing systems. Currently at MiCamp Solutions in Scottsdale, where I lead development on the WAVit Payments Android app, integrating with terminals like Clover, PAX, Dejavoo, and Sunmi.
+I help businesses find the right way to take payments, get them up and running, and build what's missing.
 
-## 🚀 What I Do
+I'm a senior software engineer in Scottsdale, Arizona, with 7+ years in financial software. I work at MiCamp Solutions, a payments company, where I lead backend architecture and work directly with clients and the sales team.
 
-My day-to-day involves merchant services APIs, PCI DSS compliance, and making sure small businesses get paid reliably. Before MiCamp, I worked at Tata Consultancy Services on a banking platform integrating OpenText services for Scotiabank in Toronto, Canada, and at Teleperformance in Bogota, Colombia developing payroll, reporting, and HR solutions.
+## What I work on
 
-## 💻 Technical Skills
+- **An in-house payment gateway** on Fiserv Rapid Connect. I'm building it with a team of Claude agents that work under rules I wrote, with threat modeling, security review, CI/CD checks and 2,700+ automated tests. I approve every payment-code change.
+- **Payment integrations** for Clover, PAX and Dejavoo terminals and Fiserv and TSYS gateways, including SNAP/EBT acceptance on Clover.
+- **WAVit Payments**, an Android payment app for merchants that I led as developer.
+- **Client solutions.** I join sales calls, learn what a client needs, guide them to the right service and help them get onboarded.
 
-**Programming:** Java, Kotlin, Python, JavaScript, TypeScript
+Most of my code is payment code, so it lives in private repositories. My site has the details: [kev-c.dev](https://kev-c.dev)
 
-**Frameworks:** Spring Boot, React, Angular, Node.js, ASP.NET Core
+## Stack
 
-**Data:** SQL Server, MySQL, MongoDB, PostgreSQL
+**Languages:** C#, Java, Kotlin, Python, JavaScript, TypeScript, SQL
 
-**Cloud/DevOps:** AWS, Azure, Docker, Jenkins, Git, CI/CD
+**Backend:** .NET, ASP.NET Core, SignalR, Spring Boot, Java EE, Node.js, REST, SOAP
 
-**APIs:** REST, SOAP
+**Data:** SQL Server, PostgreSQL, MySQL, MongoDB
 
-**Architecture:** Microservices, MVC, MVP, MVVM
+**Cloud and DevOps:** AWS, Azure, Docker, GitHub Actions, Azure DevOps, CI/CD
 
-**Tools:** Jira, Confluence, Postman, JMeter
+**Payments:** Clover, PAX, Dejavoo, Fiserv Rapid Connect, TSYS, SNAP/EBT, EMV, PCI DSS, SOC 2
 
-## 🎓 Education
+**AI:** Claude, multi-agent workflows, review rules for AI-written code
 
-- Master of Computer Science, Arizona State University (In Progress)
-- CS Professional Certification in AI and Machine Learning, Arizona State University (2025)
-- Bachelor of Science in Software Engineering, Grancolombiano Polytechnic University (2023)
+## Education
 
-## 📫 Let's Connect
+- Master of Computer Science, Arizona State University (December 2026)
+- Professional Certifications in Software Engineering, Big Data, and AI and Machine Learning, Arizona State University
+- Bachelor's degree in Software Engineering, Politécnico Grancolombiano (2023)
 
-- ✉️ Email: [contact@kev-c.dev](mailto:contact@kev-c.dev)
-- 💼 LinkedIn: [linkedin.com/in/kevc-dev](https://www.linkedin.com/in/kevc-dev/)
-- 🌐 Website: [kev-c.dev](https://kev-c.dev)
+## Contact
+
+- Email: [contact@kev-c.dev](mailto:contact@kev-c.dev)
+- LinkedIn: [linkedin.com/in/kevc-dev](https://www.linkedin.com/in/kevc-dev/)
+- Website: [kev-c.dev](https://kev-c.dev)
